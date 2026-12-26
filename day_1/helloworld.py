@@ -68,3 +68,7 @@ print(type([1,3,"Hello"])) #list
 print(type(tuple([1,2,3,4]))) #tuple
 print(type(set([4,7,2,5,1]))) #set
 print(type({'name':"Tyreik", 'age':21, 'grade':"SSS", 'gender':"male"})) #dictionary
+
+# 2. Find an Euclidean distance between (2, 3) and (10, 8)
+
+print(((3-2)**2) + ((8-10)**2))
