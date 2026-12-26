@@ -1,5 +1,4 @@
 import sys
-
 # Q1. Check the python version you are using
 print(sys.version)
 
@@ -55,3 +54,17 @@ print(type(['Asabeneh', 'Python', 'Finland']))
 print(type("Tyreik"))
 print(type("Rogers Family"))
 print(type("USA"))
+
+# Exercise 3
+
+#1. Write an example for different Python data types such as Number(Integer, Float, Complex), String, Boolean, List, Tuple, Set and Dictionary.
+
+print(type(100)) #int
+print(type(10.3)) #float
+print(type(2 + 3j)) #complex
+print(type("Hello World!")) #string
+print(type(True)) #boolean
+print(type([1,3,"Hello"])) #list
+print(type(tuple([1,2,3,4]))) #tuple
+print(type(set([4,7,2,5,1]))) #set
+print(type({'name':"Tyreik", 'age':21, 'grade':"SSS", 'gender':"male"})) #dictionary
