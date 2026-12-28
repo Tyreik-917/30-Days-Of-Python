@@ -23,3 +23,24 @@ print(type(year))
 print(type(is_married))
 print(type(is_true))
 print(type(is_light_on))
+print(len(first_name))
+print(len(first_name)-len(last_name))
+
+num_one, num_two = 5, 4
+total =num_one + num_two
+diff = num_two - num_one
+product = num_one * num_two
+division = num_one / num_two
+remainder = num_two % num_one
+exp = num_one ** num_two
+floor_division = num_one // num_two
+
+radius = 30
+area_of_circle = 2 * 3.14 * radius
+circum_of_circle = 3.14 * (radius ** 2)
+radius = input("What is the radius of the circle (meters): ")
+
+first name = input("Enter first name: ")
+last name = input("Enter last name: ")
+country = input("Enter country name: ")
+age = input("Enter age: ")
