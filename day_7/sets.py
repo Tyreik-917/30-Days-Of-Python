@@ -30,3 +30,4 @@ phrase = "I am a teacher and I love to inspire and teach people."
 
 phrase_st = set(phrase.split())
 print(len(phrase_st))
+print("Day 7 complete")
